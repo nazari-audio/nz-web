@@ -1,0 +1,8 @@
+/* Keep the raster logo transparent over one continuous brand background. */
+:root { --red: #b11f24; }
+.hero::before,
+.logo-wrap > div { display: none !important; }
+.logo-wrap img {
+  mix-blend-mode: normal !important;
+  filter: none !important;
+}

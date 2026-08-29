@@ -1,0 +1,12 @@
+# Ignore everything by default: GitHub Pages only needs the static site below.
+*
+
+# Keep the publishable site and its documentation.
+!.gitignore
+!README.md
+!index.html
+!styles.css
+!hero-fix.css
+!compact.css
+!footer-fix.css
+!nazari-logo-transparent.png
